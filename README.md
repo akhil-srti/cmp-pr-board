@@ -3,6 +3,10 @@
 A Jira-style, read-only board of the CMP team's GitHub PRs. Every column is **computed from GitHub**.
 Nobody drags cards; status changes happen in GitHub or Jira, and the board follows.
 
+![The CMP PR Review Board: a Jira sprint header above Inbox, In Review, Changes Requested and
+Approved columns, each card showing the repo, PR number, title, author, Jira status, CI, comment
+count and who the PR is waiting on](docs/board.png)
+
 ## Run locally
 
 ```bash
